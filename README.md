@@ -4,11 +4,11 @@ Ten independent rank-based ender chests with 54 storage slots each.
 
 ## Downloads and compatibility
 
-| Server target | Java | Final JAR |
-| --- | --- | --- |
-| Paper 1.21.11–26.3 | Java 21 baseline; 26.3 requires Java 25 | `ValkyriaEnderchests_1.21.11-26.3.jar` |
+| Server target | Java | Final JAR name | Download |
+| --- | --- | --- | --- |
+| Paper 1.21.11–26.3 | Java 21 baseline; 26.3 requires Java 25 | `ValkyriaEnderchests_1.21.11-26.3.jar` | [Download modern JAR](https://github.com/FiveSOCE/Valkyria_Enderchests/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaEnderchests_1.21.11-26.3.jar) |
 
-**Build status:** Initial v0.1.0 source; compilation and publication pending verification.
+**Build status:** v0.1.0 has passed Paper 1.21.11 and 26.3 API compilation checks and the release verification job. Published as an experimental prerelease. In-game runtime testing remains outstanding.
 
 [Build status](https://github.com/FiveSOCE/Valkyria_enderchests/actions) · [Releases](https://github.com/FiveSOCE/Valkyria_enderchests/releases)
 
