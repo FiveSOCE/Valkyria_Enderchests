@@ -1,0 +1,35 @@
+name: ValkyriaEnderchests
+version: 0.1.0
+main: com.valkyria.enderchests.EnderchestsPlugin
+api-version: '1.21'
+author: FiveS
+softdepend: [Essentials, LuckPerms, ValkyriaSeasons]
+commands:
+  ec:
+    aliases: [enderchest, echest]
+    description: Select or open a personal ender chest
+    usage: /ec [1-10]
+    permission: valkyriaenderchests.use
+permissions:
+  valkyriaenderchests.use:
+    default: true
+  valkyriaenderchests.limit.1:
+    default: true
+  valkyriaenderchests.limit.2:
+    default: false
+  valkyriaenderchests.limit.3:
+    default: false
+  valkyriaenderchests.limit.4:
+    default: false
+  valkyriaenderchests.limit.5:
+    default: false
+  valkyriaenderchests.limit.6:
+    default: false
+  valkyriaenderchests.limit.7:
+    default: false
+  valkyriaenderchests.limit.8:
+    default: false
+  valkyriaenderchests.limit.9:
+    default: false
+  valkyriaenderchests.limit.10:
+    default: false

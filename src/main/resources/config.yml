@@ -1,0 +1,5 @@
+# Vanilla ender chest blocks open the same selection GUI as /ec.
+replace-physical-enderchests: true
+# Disable EssentialsX's competing enderchest commands before deployment.
+messages:
+  prefix: '&5&lValkyria &8>> &r'
