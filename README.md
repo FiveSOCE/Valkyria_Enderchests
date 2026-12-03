@@ -5,10 +5,10 @@ Ten independent rank-based ender chests with 54 storage slots each.
 ## Downloads and compatibility
 
 | Server target | Java | Final JAR name | Download |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | Paper 1.21.11–26.3 | Java 21 baseline; 26.3 requires Java 25 | `ValkyriaEnderchests_1.21.11-26.3.jar` | [Download modern JAR](https://github.com/FiveSOCE/Valkyria_Enderchests/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaEnderchests_1.21.11-26.3.jar) |
 
-**Build status:** v0.1.0 has passed Paper 1.21.11 and 26.3 API compilation checks and the release verification job. Published as an experimental prerelease. In-game runtime testing remains outstanding.
+**Build status:** Modern build passed ([CI run 47092868401](https://github.com/FiveSOCE/Valkyria_Enderchests/actions/runs/47092868401)), source `57cb3ec`. Published JAR SHA-256: `e35bad32ec2918f31eeb9c111e5ccbbec69f1e38cea4e92a59a6204841328a41`. Live integration testing remains outstanding.
 
 [Build status](https://github.com/FiveSOCE/Valkyria_enderchests/actions) · [Releases](https://github.com/FiveSOCE/Valkyria_enderchests/releases)
 
@@ -48,3 +48,9 @@ The public narrow reset bridge accepts ENDER_CHESTS only, requires no online pla
 ## Testing status
 
 Initial implementation, no live server testing yet. Check command conflicts, physical block interactions, rank changes, inventory transaction recovery and full season transitions before production use.
+
+## Seasons integration verification (modern build)
+
+Physical Enderchest blocks open the selector by default; all custom chest contents reset while permissions and configuration remain.
+
+Use only on a disposable staging server until full integration testing passes.
