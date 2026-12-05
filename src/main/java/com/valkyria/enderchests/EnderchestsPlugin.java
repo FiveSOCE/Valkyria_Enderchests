@@ -40,7 +40,9 @@ public final class EnderchestsPlugin extends JavaPlugin implements Listener {
   });
  }
  private void msg(CommandSender s,String m){s.sendMessage(ChatColor.translateAlternateColorCodes('&',getConfig().getString("messages.prefix","&5&lValkyria &8>> &r")+m));}
- private int limit(Player p){for(int n=CHESTS;n>=1;n--)if(p.hasPermission("valkyriaenderchests.limit."+n))return n;return 0;}
+ private int baseLimit(Player p){for(int n=CHESTS;n>=1;n--)if(p.hasPermission("valkyriaenderchests.limit."+n))return n;return 0;}
+ private int extraLimit(Player p){for(int n=9;n>=1;n--)if(p.hasPermission("valkyriaenderchests.extra."+n))return n;return 0;}
+ private int limit(Player p){return Math.min(CHESTS,baseLimit(p)+extraLimit(p));}
  private boolean ready(Player p){return !failed&&!resetting&&p.hasPermission("valkyriaenderchests.use");}
  private String path(UUID id,int n){return "players."+id+".chests."+n;}
  private void persist()throws IOException{
